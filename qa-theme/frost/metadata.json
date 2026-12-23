@@ -1,0 +1,11 @@
+{
+	"name": "Frost",
+	"description": "The clean look of Snow, made new: a header with hills, menu tabs with icons, uncrowded question lists and side boxes. Six colours, light and dark, made for phones too.",
+	"version": "1.0.0",
+	"date": "2026-12-22",
+	"author": "ProThoughts",
+	"author_uri": "https://github.com/prothoughts",
+	"license": "GPLv2",
+	"min_q2a": "1.8",
+	"min_php": "7.0"
+}

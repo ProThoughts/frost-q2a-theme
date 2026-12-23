@@ -1,0 +1,11 @@
+{
+	"name": "Frost settings",
+	"description": "Colours, light and dark mode, hills, tab icons and side boxes for the Frost theme",
+	"version": "1.0.0",
+	"date": "2026-12-22",
+	"author": "ProThoughts",
+	"author_uri": "https://github.com/prothoughts",
+	"license": "GPLv2",
+	"min_q2a": "1.8",
+	"min_php": "7.0"
+}
